@@ -27,8 +27,10 @@ The application contains a single AWS Lambda function that:
     "recipientCount": 200
   }
 }
+```
 
 ## Project Structure
+
 
 ```text
 mailer-fulfilment-trial/

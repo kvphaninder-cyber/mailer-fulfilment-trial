@@ -1,0 +1,10 @@
+{
+  "eventId": "evt_456",
+  "type": "mailer.fulfilment.requested.v1",
+  "occurredAt": "2026-01-01T00:00:00.000Z",
+  "data": {
+    "fulfilmentRequestId": "ful_456",
+    "campaignId": "campaign_456",
+    "format": "postcard"
+  }
+}

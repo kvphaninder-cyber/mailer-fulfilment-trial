@@ -1,0 +1,20 @@
+# AWS SAM build files
+.aws-sam/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local output/test files
+response.json
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
